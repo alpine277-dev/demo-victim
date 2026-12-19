@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: <ваш_ник>/demo-action@v1
+      - uses: alpine277-dev/demo-action@v1
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
